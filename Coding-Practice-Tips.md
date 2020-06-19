@@ -11,3 +11,6 @@
 ## Packaging your project
 
 * https://packaging.python.org/tutorials/packaging-projects/
+
+## Learning PyTorch
+
