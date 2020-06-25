@@ -2,7 +2,7 @@
 
 * PyTorch > 1.5.0 
 
-  See https://pytorch.org/
+  See https://pytorch.org/get-started/locally/
 
 * Cantera > 2.5.0
   
