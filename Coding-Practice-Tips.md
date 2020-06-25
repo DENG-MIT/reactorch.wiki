@@ -4,7 +4,7 @@
 
 * https://www.python.org/dev/peps/pep-0257/
 
-## Make readdoc
+## Make read docs
 
 * https://docs.readthedocs.io/en/stable/intro/getting-started-with-sphinx.html
 
@@ -13,4 +13,6 @@
 * https://packaging.python.org/tutorials/packaging-projects/
 
 ## Learning PyTorch
+
+* https://pytorch.org/tutorials/
 
