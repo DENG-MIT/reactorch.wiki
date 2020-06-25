@@ -22,6 +22,7 @@
 
   ```shell
   git clone git@github.com:DENG-MIT/reactorch.git
+  cd reactorch
   python setup.py install
   ```
 
