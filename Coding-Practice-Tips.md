@@ -18,4 +18,4 @@
 
 ## Lint Python Code
 
-ReacTorch follows PyTorch to use [flake8] as the linter. You can install it via `conda install -c anaconda flake8 `
+ReacTorch follows PyTorch to use [flake8] as the linter [Ref](https://github.com/pytorch/pytorch/wiki/Lint-as-you-type). You can install it via `conda install -c anaconda flake8`
