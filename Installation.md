@@ -26,6 +26,12 @@
   python setup.py install
   ```
 
+  For temporary development, you can point the package to the development folder after uninstall the packge
+  ```
+  pip uninstall reactorch
+  export PYTHONPATH=<full-path-to-cloned-folder>:$PYTHONPATH
+  ```
+
 # Test Installation
 
   Run the auto-ignition case in "example".
