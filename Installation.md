@@ -1,19 +1,19 @@
 # Install dependency
 
-* PyTorch > 1.5.0 
+* PyTorch >= 1.5 
 
   See https://pytorch.org/get-started/locally/
 
-* Cantera > 2.5.0
+* Cantera >= 2.5
   
-  For anaconda
+  With conda
   ```shell
   conda install -c cantera/label/dev cantera
   ``` 
 
 * ruamel.yaml
   
-  For anaconda
+  With conda
   ```shell
   conda install -c conda-forge ruamel.yaml
   ```
