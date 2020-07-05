@@ -1,10 +1,10 @@
 # Install dependency
 
-* PyTorch >= 1.5 
+* PyTorch
 
   See https://pytorch.org/get-started/locally/
 
-* Cantera >= 2.5
+* Cantera >= 2.5.0
   
   With conda
   ```shell
