@@ -25,9 +25,6 @@
   cd reactorch
   python setup.py install
   ```
-  ## Using pip
-  `pip install reactorch`
-
   For temporary development, you can point the package to the development folder after uninstalling the package
   ```
   pip uninstall reactorch
